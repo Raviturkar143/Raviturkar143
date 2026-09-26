@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hi, I'm Ravi 👋
 
-<!--
-**Raviturkar143/Raviturkar143** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Engineer** with 2.5+ years in IT/Software, focused on building reliable data pipelines and migrations.
 
-Here are some ideas to get you started:
+- 🔭 Currently working on end-to-end data engineering projects using Databricks & PySpark
+- 🌱 Deepening my skills in distributed data processing and cloud data platforms
+- 💼 Open to Data Engineer roles
+- 🛠️ **Skills:** SQL · Python · PySpark · Databricks · Java · Linux · Data Migration
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📌 Featured Projects
+- [ins_de_project](https://github.com/Raviturkar143/ins_de_project) — End-to-end Data Engineering pipeline built on Databricks
+
+### 📫 Connect
+- LinkedIn: https://www.linkedin.com/in/raviturkar/
+- Email: raviturkar143@gmail.com
